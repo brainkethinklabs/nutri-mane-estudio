@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="Nutri Mane" />
+  <link rel="apple-touch-icon" href="assets/nutria-nutricionista.png" />
+  <link rel="icon" type="image/png" href="assets/nutria-nutricionista.png" />
+  <meta name="theme-color" content="#101a2b" />
+  <title>NUTRI MANE ESTUDIO · Aprende jugando</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="companion.css" />
+</head>
+<body>
+  <a class="skip-link" href="#mainContent">Ir al contenido</a>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#inicio" data-view="home" aria-label="Nutri Mane Estudio inicio">
+        <span class="brand-mark"><img src="assets/nutria-nutricionista.png" alt="" /></span>
+        <span><strong>NUTRI MANE</strong><small>estudio · nutrición clínica</small></span>
+      </a>
+      <div class="top-actions">
+        <span class="xp-pill" id="xpLabel">0 XP · Exploradora</span>
+        <button class="icon-button" id="exportProgress" aria-label="Descargar copia de mi avance">Guardar avance</button>
+        <button class="icon-button" id="themeToggle" title="Cambiar tema" aria-label="Cambiar tema">◐</button>
+        <button class="ghost-button" id="resetProgress">Reiniciar avance</button>
+      </div>
+    </header>
+
+    <main id="mainContent">
+      <section id="view-home" class="view active-view">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">NUTRI MANE ESTUDIO · TU RUTA EN 4 DÍAS</p>
+            <h1>Aprende jugando.<br><em>Domina nutrición clínica.</em></h1>
+            <p class="lede">La guarida de estudio de tu nutria nutricionista: tarjetas, desafíos rápidos, casos y rachas para transformar tus apuntes en respuestas.</p>
+            <div class="hero-actions">
+              <button class="primary-button" data-view="games">Entrar a la sala arcade</button>
+              <button class="secondary-button" data-view="plan">Ver plan de 4 días</button>
+            </div>
+            <p class="microcopy">A tu ritmo · responde, juega y descubre cuánto recuerdas</p>
+          </div>
+          <div class="hero-card">
+            <img class="hero-mascot-image" src="assets/nutria-nutricionista.png" alt="Nutria nutricionista" />
+            <div class="hero-card-top"><span class="status-dot"></span><span>HOY · SESIÓN RECOMENDADA</span></div>
+            <div class="hero-number" id="dueCount">12</div>
+            <p>tarjetas pendientes</p>
+            <div class="mini-progress"><span id="heroProgressBar"></span></div>
+            <div class="hero-card-footer"><span id="heroProgressText">0% practicado</span><span>¡Una a la vez!</span></div>
+          </div>
+        </div>
+        <div class="mane-tip"><span class="tip-spark">✦</span><p id="maneMessage">Tu compañera dice: intenta responder antes de mirar. ¡Cada intento cuenta!</p><button class="text-button" id="newTip">Otro consejo</button></div>
+
+        <div class="stats-grid">
+          <article class="stat-card"><span class="stat-label">MATERIA</span><strong id="topicCount">6 bloques</strong><small>de evaluación nutricional a EPOC</small></article>
+          <article class="stat-card"><span class="stat-label">TARJETAS</span><strong id="cardCount">48</strong><small>conceptos de alta prioridad</small></article>
+          <article class="stat-card"><span class="stat-label">QUIZ</span><strong id="quizCount">24 preguntas</strong><small>con explicación después de responder</small></article>
+          <article class="stat-card accent-stat"><span class="stat-label">RACHA DE ESTUDIO</span><strong id="streakCount">0 días</strong><small>practica cada día para mantenerla</small></article>
+        </div>
+
+        <div class="section-heading"><div><p class="eyebrow">RUTA DE ESTUDIO</p><h2>Tu mapa de contenidos</h2></div><button class="text-button" data-view="summary">Abrir resumen completo</button></div>
+        <div class="topic-grid" id="topicGrid"></div>
+
+        <section class="game-lounge">
+          <div class="lounge-copy"><p class="eyebrow">LA GUARIDA DE ESTUDIO</p><h2>Elige tu desafío.</h2><p>Cuando cambias de formato, obligas a tu cerebro a recuperar la idea de otra manera. Cada juego entrena una habilidad distinta.</p><button class="primary-button" data-view="games">Ver todos los juegos</button></div>
+          <div class="lounge-games"><button class="lounge-game lime" data-game="streak"><span>⚡</span><strong>Racha relámpago</strong><small>10 respuestas · 60 segundos</small></button><button class="lounge-game cyan" data-game="match"><span>🧩</span><strong>Parejas nutritivas</strong><small>Une concepto y clave</small></button><button class="lounge-game pink" data-game="speed"><span>🎯</span><strong>Semáforo exprés</strong><small>Decide: correcto o trampa</small></button><button class="lounge-game orange" data-game="case"><span>🩺</span><strong>Caso clínico</strong><small>Piensa como nutricionista</small></button></div>
+        </section>
+
+        <div class="method-callout">
+          <div class="callout-icon">↺</div>
+          <div><strong>Cómo usarlo para aprender más en menos tiempo</strong><p>Intenta responder antes de mirar, califica tu recuerdo con honestidad y vuelve a las tarjetas difíciles mañana. El sistema mezcla práctica de recuperación, espaciado e intercalado.</p></div>
+          <button class="secondary-button" data-view="memory">Ver técnica</button>
+        </div>
+      </section>
+
+      <section id="view-plan" class="view">
+        <div class="page-intro"><p class="eyebrow">PLAN INTENSIVO</p><h1>Cuatro días, cuatro movimientos.</h1><p>Haz sesiones de 25–35 minutos, descansa 5 minutos y termina cada bloque con recuperación sin mirar.</p></div>
+        <div class="day-grid" id="dayGrid"></div>
+        <div class="study-rhythm"><span class="rhythm-number">25</span><div><strong>Ritmo recomendado</strong><p>25 min de concentración · 5 min de descanso · 3 ciclos por bloque. La noche antes: mezcla preguntas, no releas todo.</p></div><button class="primary-button" id="startTimer">Iniciar temporizador</button></div>
+      </section>
+
+      <section id="view-summary" class="view">
+        <div class="page-intro split-intro"><div><p class="eyebrow">RESUMEN + DETALLES</p><h1>La materia en capas.</h1><p>Primero mira la idea central; abre los detalles solo para corregir lagunas.</p></div><div class="search-wrap"><label for="summarySearch">Buscar concepto</label><input id="summarySearch" type="search" placeholder="Ej. ascitis, NRS, disfagia…" /></div></div>
+        <div class="summary-layout"><aside class="topic-filter" id="summaryFilters"></aside><div class="summary-list" id="summaryList"></div></div>
+      </section>
+
+      <section id="view-flashcards" class="view">
+        <div class="page-intro split-intro"><div><p class="eyebrow">RECUPERACIÓN ACTIVA</p><h1>Flashcards que te hacen pensar.</h1><p>Lee la pregunta, responde en voz alta o por escrito y recién después revela.</p></div><div class="filter-row"><select id="cardTopicFilter" aria-label="Filtrar por bloque"><option value="all">Todos los bloques</option></select><select id="cardDueFilter" aria-label="Filtrar tarjetas"><option value="due">Para hoy</option><option value="all">Todas</option><option value="new">Nuevas</option></select></div></div>
+        <div class="flashcard-area"><div class="card-meta"><span id="cardPosition">1 / 12</span><span id="cardTopicLabel">BASES</span></div><article class="flashcard" id="flashcard"><div class="card-front"><span class="card-kicker">PREGUNTA</span><h2 id="cardQuestion"></h2><p class="card-hint">No mires todavía · formula tu respuesta</p></div><div class="card-back"><span class="card-kicker">RESPUESTA + CLAVE</span><div id="cardAnswer"></div></div></article><div class="card-controls"><button class="secondary-button" id="flipCard">Revelar respuesta</button><button class="icon-button" id="prevCard" aria-label="Tarjeta anterior">←</button><button class="icon-button" id="nextCard" aria-label="Tarjeta siguiente">→</button></div><div class="rating-row" id="ratingRow"><span>¿Cómo te fue?</span><button data-rating="again" class="rating again">Otra vez</button><button data-rating="hard" class="rating hard">Difícil</button><button data-rating="good" class="rating good">Bien</button><button data-rating="easy" class="rating easy">Fácil</button></div></div>
+        <div class="flashcard-note"><strong>Regla del repaso</strong><p>“Bien” no significa que te sonó familiar: significa que pudiste producir la respuesta sin pistas. Si dudas, marca “Difícil”.</p></div>
+      </section>
+
+      <section id="view-quiz" class="view">
+        <div class="page-intro split-intro"><div><p class="eyebrow">PRÁCTICA DE EXAMEN</p><h1>Quiz mixto.</h1><p>Las preguntas mezclan temas para entrenar discriminación y aplicación, no solo reconocimiento.</p></div><div class="quiz-score" id="quizScore">0 / 0</div></div>
+        <div class="quiz-shell"><div class="quiz-progress"><span id="quizProgressBar"></span></div><div class="quiz-question-number" id="quizNumber">Pregunta 1</div><h2 id="quizQuestion"></h2><div class="quiz-options" id="quizOptions"></div><div class="quiz-feedback" id="quizFeedback"></div><div class="quiz-actions"><button class="secondary-button" id="nextQuiz" disabled>Siguiente</button><button class="text-button" id="restartQuiz">Reiniciar quiz</button></div></div>
+      </section>
+
+      <section id="view-games" class="view">
+        <div class="page-intro"><p class="eyebrow">ARCADE NUTRICIONAL</p><h1>Pequeños retos.<br>Grandes conexiones.</h1><p>Elige tu juego y practica con tu nutria. Puedes elegir un reto con tiempo o jugar a tu ritmo.</p><label class="pace-toggle"><input type="checkbox" id="untimedGame" /> Racha sin límite de tiempo</label></div>
+        <div class="arcade-grid"><button class="arcade-card lime" data-game="streak"><span class="arcade-emoji">⚡</span><div><h3>Racha relámpago</h3><p>Responde 10 preguntas antes de que termine el tiempo. Cada acierto mantiene tu combo.</p><strong>Recuperación + velocidad</strong></div></button><button class="arcade-card cyan" data-game="match"><span class="arcade-emoji">🧩</span><div><h3>Parejas nutritivas</h3><p>Encuentra la pareja entre definición, cifra, nutriente y conducta dietaria.</p><strong>Asociación + memoria</strong></div></button><button class="arcade-card pink" data-game="speed"><span class="arcade-emoji">🎯</span><div><h3>Semáforo exprés</h3><p>Marca “sí” o “no” ante afirmaciones rápidas y descubre la explicación.</p><strong>Discriminación + feedback</strong></div></button><button class="arcade-card orange" data-game="case"><span class="arcade-emoji">🩺</span><div><h3>Caso clínico</h3><p>Lee un mini caso, elige la prioridad y explica por qué.</p><strong>Aplicación + razonamiento</strong></div></button></div>
+        <div class="game-stage" id="gameStage"><div class="stage-header"><button class="text-button" id="backToArcade">← Volver a juegos</button><span id="gameModeLabel">DESAFÍO</span></div><div id="gameContent"></div></div>
+      </section>
+
+      <section id="view-memory" class="view">
+        <div class="page-intro"><p class="eyebrow">MEMORIZACIÓN INTELIGENTE</p><h1>Convierte listas en rutas.</h1><p>Usa el método: recordar → explicar → comparar → corregir. No copies; reconstruye.</p></div>
+        <div class="memory-grid" id="memoryGrid"></div>
+        <div class="sources-card"><div><p class="eyebrow">POR QUÉ FUNCIONA</p><h2>La ciencia detrás del método</h2><p>La práctica de recuperación y la práctica distribuida están entre las estrategias con mayor utilidad general para retener información. El resaltado y la relectura ayudan menos si no van seguidos de recuperación.</p></div><div class="source-links"><a href="https://pubmed.ncbi.nlm.nih.gov/18276894/" target="_blank" rel="noreferrer">Karpicke & Roediger · Science</a><a href="https://pubmed.ncbi.nlm.nih.gov/16719566/" target="_blank" rel="noreferrer">Cepeda et al. · práctica distribuida</a><a href="https://www.psychologicalscience.org/journals/pspi/1529100612453266/" target="_blank" rel="noreferrer">Dunlosky et al. · técnicas de estudio</a></div></div>
+      </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Navegación principal"><button data-view="home" class="active">Inicio</button><button data-view="plan">Plan</button><button data-view="summary">Resumen</button><button data-view="flashcards">Tarjetas</button><button data-view="games">Juegos</button><button data-view="quiz">Quiz</button><button data-view="memory">Memoriza</button></nav>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="celebration" id="celebration" aria-hidden="true"></div>
+  <aside class="mane-companion" id="maneCompanion" aria-label="Tu nutria, compañera de estudio">
+    <div class="companion-bubble" id="companionBubble"><strong>Estoy contigo</strong><p id="companionMessage" role="status" aria-live="polite" aria-atomic="true">¡Tú puedes! Vamos una pregunta a la vez.</p></div>
+    <div class="companion-tools"><button id="companionMove" aria-label="Mover la nutria al otro lado" title="Cambiar de lado">⇄</button><button id="companionMinimize" aria-label="Reducir la nutria" aria-expanded="true" title="Reducir mascota">−</button></div>
+    <button class="companion-avatar" id="companionAvatar" aria-label="Hablar con tu nutria. También puedes arrastrarla para moverla." title="Toca para recibir ánimo o arrastra para mover"><span class="companion-glow" aria-hidden="true"></span><img id="companionImage" src="assets/mascota/saludo.png" alt="Nutria saludando" draggable="false" /><span class="companion-name" aria-hidden="true">Tu compañera ✦</span></button>
+  </aside>
+  <dialog id="timerDialog"><div class="timer-dialog"><button class="dialog-close" id="closeTimer">×</button><p class="eyebrow">CICLO DE ENFOQUE</p><div class="timer-value" id="timerValue">25:00</div><p id="timerLabel">Respira, elige un bloque y comienza.</p><div class="timer-actions"><button class="primary-button" id="timerToggle">Comenzar</button><button class="secondary-button" id="timerReset">Reiniciar</button></div></div></dialog>
+  <script src="app.js"></script>
+  <script src="ui.js"></script>
+  <script src="companion.js"></script>
+</body>
+</html>
